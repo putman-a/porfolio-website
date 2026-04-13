@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio website for Andrew Putman — Researcher, Analyst, and PhD Student.">
+  <title>Andrew Putman | Academic Portfolio</title>
+
+  <!-- Google Fonts: Inter (weights 400, 600, 800) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Skip to main content (accessibility) -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- ══════════════════════════════════════════════════════════
+       SITE HEADER
+       ══════════════════════════════════════════════════════════ -->
+  <header class="site-header" role="banner">
+
+    <!-- Left: Name card -->
+    <!-- PLACEHOLDER: Replace name and roles with real values -->
+    <div class="name-card">
+      <span class="name-card__name">Andrew<br>Putman</span>
+      <ul class="name-card__roles" aria-label="Roles">
+        <li>Researcher</li>
+        <li>Analyst</li>
+        <li>PhD Student</li>
+      </ul>
+    </div>
+
+    <!-- Right: Navigation banner -->
+    <nav class="site-nav" aria-label="Primary navigation">
+      <button class="nav-toggle"
+              aria-expanded="false"
+              aria-controls="nav-links"
+              aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#projects" class="nav-btn">Projects</a></li>
+        <!-- PLACEHOLDER: Replace PLACEHOLDER with your actual ORCID iD -->
+        <li>
+          <a href="https://orcid.org/PLACEHOLDER"
+             class="nav-btn"
+             target="_blank"
+             rel="noopener noreferrer">ORCID</a>
+        </li>
+        <li><a href="#contact" class="nav-btn">Contact</a></li>
+        <!-- PLACEHOLDER: Replace with path to your actual CV PDF -->
+        <li>
+          <a href="assets/cv-placeholder.pdf"
+             class="nav-btn"
+             target="_blank"
+             rel="noopener noreferrer">CV</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ══════════════════════════════════════════════════════════
+       MAIN CONTENT
+       ══════════════════════════════════════════════════════════ -->
+  <main id="main-content">
+
+    <!-- ── Above-the-fold: Bio + Highlighted Projects ─────── -->
+    <section class="above-fold" aria-label="Introduction and highlighted projects">
+
+      <!-- Bio card -->
+      <aside class="bio-card" aria-labelledby="bio-heading">
+        <div class="bio-card__avatar">
+          <!-- PLACEHOLDER: Replace src with path to your headshot, or remove this block -->
+          <div class="bio-card__avatar-placeholder" role="img" aria-label="Portrait placeholder">
+            &#9679;
+          </div>
+        </div>
+
+        <h2 id="bio-heading" class="section-label">Bio</h2>
+
+        <!-- PLACEHOLDER: Replace with your actual bio -->
+        <p class="bio-card__text">
+          PhD student at [University Name], Department of [Field].
+          Research focuses on [Topic A], [Topic B], and [Topic C].
+          Previously [Position] at [Organisation]. Interested in
+          mixed-methods approaches to [broad theme].
+        </p>
+
+        <!-- PLACEHOLDER: Replace with your actual research interests -->
+        <ul class="bio-card__interests" aria-label="Research interests">
+          <li>[Research Interest 1]</li>
+          <li>[Research Interest 2]</li>
+          <li>[Research Interest 3]</li>
+        </ul>
+      </aside>
+
+      <!-- Highlighted projects (3 cards) -->
+      <div class="highlight-strip" aria-label="Highlighted projects">
+
+        <!-- PLACEHOLDER: Replace with real project details -->
+        <article class="project-card">
+          <span class="project-card__label">Highlighted Project 1</span>
+          <div class="project-card__body">
+            <p>Brief description of this highlighted work, its methodology, and significance to your field.</p>
+          </div>
+          <a href="#project-1" class="project-card__pill-link">Project Title Placeholder</a>
+        </article>
+
+        <!-- PLACEHOLDER: Replace with real project details -->
+        <article class="project-card">
+          <span class="project-card__label">Highlighted Project 2</span>
+          <div class="project-card__body">
+            <p>Brief description of this highlighted work, its methodology, and significance to your field.</p>
+          </div>
+          <a href="#project-2" class="project-card__pill-link">Project Title Placeholder</a>
+        </article>
+
+        <!-- PLACEHOLDER: Replace with real project details -->
+        <article class="project-card">
+          <span class="project-card__label">Highlighted Project 3</span>
+          <div class="project-card__body">
+            <p>Brief description of this highlighted work, its methodology, and significance to your field.</p>
+          </div>
+          <a href="#project-3" class="project-card__pill-link">Project Title Placeholder</a>
+        </article>
+
+      </div><!-- /.highlight-strip -->
+    </section>
+
+    <!-- ── Full Projects Grid ─────────────────────────────── -->
+    <section id="projects" class="section-projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading" class="section-title">Projects</h2>
+
+      <div class="projects-grid">
+
+        <!-- PLACEHOLDER: Replace with real project 1 -->
+        <article class="project-card" id="project-1">
+          <span class="project-card__label">Highlighted Project 1</span>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Project Title Placeholder</h3>
+            <p class="project-card__desc">
+              Describe the project here — what it explores, how it was conducted,
+              and what the key findings or outputs were. Two to three sentences.
+            </p>
+            <ul class="project-card__tags" aria-label="Tags">
+              <li class="tag">Tag A</li>
+              <li class="tag">Tag B</li>
+            </ul>
+          </div>
+          <!-- PLACEHOLDER: Replace # with a link to your project page, paper, or repo -->
+          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
+        </article>
+
+        <!-- PLACEHOLDER: Replace with real project 2 -->
+        <article class="project-card" id="project-2">
+          <span class="project-card__label">Highlighted Project 2</span>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Project Title Placeholder</h3>
+            <p class="project-card__desc">
+              Describe the project here — what it explores, how it was conducted,
+              and what the key findings or outputs were. Two to three sentences.
+            </p>
+            <ul class="project-card__tags" aria-label="Tags">
+              <li class="tag">Tag A</li>
+              <li class="tag">Tag B</li>
+            </ul>
+          </div>
+          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
+        </article>
+
+        <!-- PLACEHOLDER: Replace with real project 3 -->
+        <article class="project-card" id="project-3">
+          <span class="project-card__label">Highlighted Project 3</span>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Project Title Placeholder</h3>
+            <p class="project-card__desc">
+              Describe the project here — what it explores, how it was conducted,
+              and what the key findings or outputs were. Two to three sentences.
+            </p>
+            <ul class="project-card__tags" aria-label="Tags">
+              <li class="tag">Tag A</li>
+              <li class="tag">Tag B</li>
+            </ul>
+          </div>
+          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
+        </article>
+
+        <!-- PLACEHOLDER: Replace with real project 4 -->
+        <article class="project-card" id="project-4">
+          <span class="project-card__label">Project 4</span>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Project Title Placeholder</h3>
+            <p class="project-card__desc">
+              Describe the project here — what it explores, how it was conducted,
+              and what the key findings or outputs were. Two to three sentences.
+            </p>
+            <ul class="project-card__tags" aria-label="Tags">
+              <li class="tag">Tag A</li>
+              <li class="tag">Tag B</li>
+            </ul>
+          </div>
+          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
+        </article>
+
+        <!-- PLACEHOLDER: Replace with real project 5 -->
+        <article class="project-card" id="project-5">
+          <span class="project-card__label">Project 5</span>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Project Title Placeholder</h3>
+            <p class="project-card__desc">
+              Describe the project here — what it explores, how it was conducted,
+              and what the key findings or outputs were. Two to three sentences.
+            </p>
+            <ul class="project-card__tags" aria-label="Tags">
+              <li class="tag">Tag A</li>
+              <li class="tag">Tag B</li>
+            </ul>
+          </div>
+          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
+        </article>
+
+        <!-- PLACEHOLDER: Replace with real project 6 -->
+        <article class="project-card" id="project-6">
+          <span class="project-card__label">Project 6</span>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Project Title Placeholder</h3>
+            <p class="project-card__desc">
+              Describe the project here — what it explores, how it was conducted,
+              and what the key findings or outputs were. Two to three sentences.
+            </p>
+            <ul class="project-card__tags" aria-label="Tags">
+              <li class="tag">Tag A</li>
+              <li class="tag">Tag B</li>
+            </ul>
+          </div>
+          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
+        </article>
+
+      </div><!-- /.projects-grid -->
+    </section>
+
+    <!-- ── Contact ────────────────────────────────────────── -->
+    <section id="contact" class="section-contact" aria-labelledby="contact-heading">
+      <div class="contact-card">
+        <h2 id="contact-heading" class="section-label">Contact</h2>
+
+        <!-- PLACEHOLDER: Replace with your real email address -->
+        <p>
+          The best way to reach me is by email at
+          <a href="mailto:placeholder@university.edu" class="contact-link">
+            placeholder@university.edu
+          </a>.
+        </p>
+
+        <!-- PLACEHOLDER: Replace each # with your real profile URLs -->
+        <ul class="contact-links" aria-label="External profiles">
+          <li>
+            <a href="https://orcid.org/PLACEHOLDER"
+               class="contact-link"
+               target="_blank"
+               rel="noopener noreferrer">&#10132; ORCID Profile</a>
+          </li>
+          <li>
+            <a href="https://scholar.google.com/citations?user=PLACEHOLDER"
+               class="contact-link"
+               target="_blank"
+               rel="noopener noreferrer">&#10132; Google Scholar</a>
+          </li>
+          <li>
+            <a href="https://github.com/PLACEHOLDER"
+               class="contact-link"
+               target="_blank"
+               rel="noopener noreferrer">&#10132; GitHub</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ── CV ─────────────────────────────────────────────── -->
+    <section id="cv" class="section-cv" aria-labelledby="cv-heading">
+      <div class="cv-card">
+        <h2 id="cv-heading" class="section-label">Curriculum Vitae</h2>
+        <p>Download a PDF copy of my full CV below.</p>
+        <!-- PLACEHOLDER: Replace href with the path to your actual CV -->
+        <a href="assets/cv-placeholder.pdf"
+           class="btn-download"
+           target="_blank"
+           rel="noopener noreferrer">
+          &#8659; Download CV (PDF)
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════════
+       FOOTER
+       ══════════════════════════════════════════════════════════ -->
+  <!-- PLACEHOLDER: Replace name and year as needed -->
+  <footer class="site-footer" role="contentinfo">
+    <p>&copy; 2026 Andrew Putman</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
