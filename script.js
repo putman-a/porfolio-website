@@ -42,7 +42,19 @@ if (navToggle && navLinks) {
   });
 }
 
-// ── 3. Active nav link highlighting on scroll ─────────────────────
+// ── 3. Expandable bio toggle ──────────────────────────────────────
+const bioToggle = document.querySelector('.bio-toggle');
+if (bioToggle) {
+  bioToggle.addEventListener('click', function () {
+    const more = document.getElementById('bio-more');
+    const expanded = this.getAttribute('aria-expanded') === 'true';
+    more.classList.toggle('bio-expandable--hidden', expanded);
+    this.setAttribute('aria-expanded', String(!expanded));
+    this.textContent = expanded ? 'Read more ↓' : 'Read less ↑';
+  });
+}
+
+// ── 4. Active nav link highlighting on scroll ─────────────────────
 // Uses IntersectionObserver to apply .nav-btn--active as sections
 // enter the viewport. Falls back gracefully if API is unavailable.
 const sections = document.querySelectorAll('section[id]');

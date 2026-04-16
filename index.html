@@ -57,9 +57,9 @@
         </li>
         <!-- Contact info link-->
         <li><a href="#contact" class="nav-btn">Contact</a></li>
-        <!-- PLACEHOLDER: Replace with path to your actual CV PDF -->
+        <!-- Public CV PDF -->
         <li>
-          <a href="assets/cv-placeholder.pdf"
+          <a href="assets/Public_CV.pdf"
              class="nav-btn"
              target="_blank"
              rel="noopener noreferrer">CV</a>
@@ -90,10 +90,24 @@
         <!-- PLACEHOLDER: Replace with your actual bio -->
         <p class="bio-card__text">
           Hi! I'm a Researcher and PhD student in the <a href="https://www.healthsystemsresearch.ca/" class="contact-link" target="_blank" rel="noopener noreferrer">Health Systems Research Lab</a> and the <a href="https://www.trustworthyai.ca/" class="contact-link" target="_blank" rel="noopener noreferrer">Trustworthy AI Lab</a> at <a href="https://ontariotechu.ca/" class="contact-link" target="_blank" rel="noopener noreferrer">Ontario Tech University</a>.<br><br>
-          My doctoral research looks at how we can assess fairness in predictive algorithms/AI systems in ways that are meaningful to the people impacted by those systems.<br><br>
-          I received my master's of health sciences from Ontario Tech where I co-developed a new measurement tool</a> that aims to improve our understanding of how sex and gender influence our health. Outside of my graduate studies, I have had the pleasure to contribute to a diverse range of research projects.<br><br>
-          My primary research interests centre around bias, fairness, and equity in health and predicitve systems. I care deeply about the HOWs and WHYs that underpin our knowledge.<br><br>
-          On this page you can find links to my published work as well as see visualization and data storytelling projects that I have been working on.
+        </p>
+
+        <div class="bio-expandable bio-expandable--hidden" id="bio-more">
+          <p class="bio-card__text">
+            My doctoral research looks at how we can assess fairness in predictive algorithms/AI systems in ways that are meaningful to the people impacted by those systems.
+          </p>
+          <p class="bio-card__text">
+            I received my master's of health sciences from Ontario Tech where I co-developed a new measurement tool that aims to improve our understanding of how sex and gender influence our health. Outside of my graduate studies, I have had the pleasure to contribute to a diverse range of research projects.
+          </p>
+          <p class="bio-card__text">
+            My primary research interests centre around bias, fairness, and equity in health and predicitve systems. I care deeply about the HOWs and WHYs that underpin our knowledge.
+          </p>
+          </div>
+
+          <button class="bio-toggle" aria-expanded="false" aria-controls="bio-more">Read more ↓</button>
+
+          <p class="bio-card__text">
+            <br>On this page you can find links to my published work as well as see visualization and data storytelling projects that I have been working on.
         </p>
       </aside>
 
@@ -102,6 +116,9 @@
 
         <!-- HIGHLIGHT 1 -->
         <article class="project-card">
+          <div class="project-card__image">
+            <img src="assets/projectcard_image/crop_sgba52.png" alt="SGBA-5 Tool" loading="lazy">
+          </div>
           <span class="project-card__label">Tool: The SGBA-5</span>
           <div class="project-card__body">
             <p>The sex- and gender-based assessment tool-5 item (SGBA-5) is a measurement tool that I co-developed with Prof. Shilpa Dogra to help health researchers better understand how sex and gender influences health, particularly in studies that have small sample sizes.</p>
@@ -114,6 +131,9 @@
 
         <!-- HIGHLIGHT 2 -->
         <article class="project-card">
+          <div class="project-card__image">
+            <img src="assets/projectcard_image/crop_person-scrolly.png" alt="Person-centred scrollytelling" loading="lazy">
+          </div>
           <span class="project-card__label">Data Story: Who Says It's Fair?</span>
           <div class="project-card__body">
             <p>
@@ -122,18 +142,22 @@
             </p>
           </div>
           <div></div>
-          <!--- ADD LINK TO ARTILCE -->
-          <a href="#project-2" class="project-card__pill-link">Who Says It's Fair?<br>(Article)</a>
+          <a href="https://bias-personcentred-scrollytell.vercel.app/" class="project-card__pill-link">Who Says It's Fair?<br>(Article)</a>
           <a href="https://github.com/putman-a/bias-personcentred-scrollytell" class="project-card__pill-link">Code Behind the Article<br>(GitHub Repo)</a>
         </article>
 
         <!-- Highlight 3 -->
         <article class="project-card">
-          <span class="project-card__label">Highlighted Project 3</span>
-          <div class="project-card__body">
-            <p>Brief description of this highlighted work, its methodology, and significance to your field.</p>
+          <div class="project-card__image">
+            <img src="assets/projectcard_image/crop_storyboard.png" alt="Person-centred scrollytelling" loading="lazy">
           </div>
-          <a href="#project-3" class="project-card__pill-link">Project Title Placeholder</a>
+          <span class="project-card__label">Design Process: Bill 2 Storyboard </span>
+          <div class="project-card__body">
+            <p>
+              PLACEHOLDER -- Translate storyboard reflection into blog format.
+            </p>
+          </div>
+          <a href="#project-3" class="project-card__pill-link">PLACEHOLDER</a>
         </article>
 
       </div><!-- /.highlight-strip -->
@@ -160,42 +184,46 @@
               <li class="tag">2024</li>
             </ul>
           </div>
-          <!-- PLACEHOLDER: Replace # with a link to your project page, paper, or repo -->
-          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
+          <div></div>
+          <a href="https://doi.org/10.1371/journal.pone.0323834.s001" class="project-card__pill-link">The SGBA-5 Documentation and Instructions for Use<br>(PDF)</a>
+          <a href="https://doi.org/10.1371/journal.pone.0323834" class="project-card__pill-link">Intial Validity and Reliability Testing of the SGBA-5<br>(Journal Article)</a>
+          <a href="https://putman-a.github.io/SGBA-5_example_analysis/" class="project-card__pill-link">Example Analysis: Using the SGBA-5 with Simulated Data<br>(eBook)</a>
         </article>
 
-        <!-- PLACEHOLDER: Replace with real project 2 -->
+        <!-- Scrollytelling Bias -->
         <article class="project-card" id="project-2">
-          <span class="project-card__label">Highlighted Project 2</span>
+          <span class="project-card__label">Data Story</span>
           <div class="project-card__body">
-            <h3 class="project-card__title">Project Title Placeholder</h3>
+            <h3 class="project-card__title">Who Says It's Fair?</h3>
             <p class="project-card__desc">
-              Describe the project here — what it explores, how it was conducted,
-              and what the key findings or outputs were. Two to three sentences.
+              This work-in-progress data storytelling article uses the d3 and scrollama javascript libraries in svelte to scaffold an introduction to current AI harms.<br><br>
+              Readers are lead through exploring AI harms at a systemic level using data from the AI Incident Respository before centring the story on how real people are being affected through anonmyized qualitative snapshots.
             </p>
             <ul class="project-card__tags" aria-label="Tags">
-              <li class="tag">Tag A</li>
-              <li class="tag">Tag B</li>
+              <li class="tag">Fairness</li>
+              <li class="tag">Scrollytelling</li>
+              <li class="tag">2026</li>
             </ul>
           </div>
-          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
+          <div></div>
+          <a href="https://bias-personcentred-scrollytell.vercel.app/" class="project-card__pill-link">Who Says It's Fair?<br>(Article)</a>
+          <a href="https://github.com/putman-a/bias-personcentred-scrollytell" class="project-card__pill-link">Code Behind the Article<br>(GitHub Repo)</a>
         </article>
 
         <!-- PLACEHOLDER: Replace with real project 3 -->
         <article class="project-card" id="project-3">
-          <span class="project-card__label">Highlighted Project 3</span>
+          <span class="project-card__label">Design Process</span>
           <div class="project-card__body">
-            <h3 class="project-card__title">Project Title Placeholder</h3>
+            <h3 class="project-card__title">Bill 2 Storyboard</h3>
             <p class="project-card__desc">
-              Describe the project here — what it explores, how it was conducted,
-              and what the key findings or outputs were. Two to three sentences.
+              PLACEHOLDER -- Translate storyboard reflection into blog format.
             </p>
             <ul class="project-card__tags" aria-label="Tags">
-              <li class="tag">Tag A</li>
-              <li class="tag">Tag B</li>
+              <li class="tag">Process</li>
+              <li class="tag">2026</li>
             </ul>
           </div>
-          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
+          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">PLACEHOLDER</a>
         </article>
 
         <!-- PLACEHOLDER: Replace with real project 4 -->
@@ -204,19 +232,18 @@
           <div class="project-card__body">
             <h3 class="project-card__title">Project Title Placeholder</h3>
             <p class="project-card__desc">
-              Describe the project here — what it explores, how it was conducted,
-              and what the key findings or outputs were. Two to three sentences.
+              PLACEHOLDER -- TBD
             </p>
             <ul class="project-card__tags" aria-label="Tags">
               <li class="tag">Tag A</li>
               <li class="tag">Tag B</li>
             </ul>
           </div>
-          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
+          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">PLACEHOLDER</a>
         </article>
 
         <!-- PLACEHOLDER: Replace with real project 5 -->
-        <article class="project-card" id="project-5">
+        <!-- <article class="project-card" id="project-5">
           <span class="project-card__label">Project 5</span>
           <div class="project-card__body">
             <h3 class="project-card__title">Project Title Placeholder</h3>
@@ -226,14 +253,14 @@
             </p>
             <ul class="project-card__tags" aria-label="Tags">
               <li class="tag">Tag A</li>
-              <li class="tag">Tag B</li>
+              <li class="tag">Tag B</li> -->
             </ul>
           </div>
-          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
+          <!-- <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a> -->
         </article>
 
         <!-- PLACEHOLDER: Replace with real project 6 -->
-        <article class="project-card" id="project-6">
+        <!-- <article class="project-card" id="project-6">
           <span class="project-card__label">Project 6</span>
           <div class="project-card__body">
             <h3 class="project-card__title">Project Title Placeholder</h3>
@@ -247,7 +274,7 @@
             </ul>
           </div>
           <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
-        </article>
+        </article> -->
 
       </div><!-- /.projects-grid -->
     </section>
@@ -260,27 +287,27 @@
         <!-- PLACEHOLDER: Replace with your real email address -->
         <p>
           The best way to reach me is by email at
-          <a href="mailto:placeholder@university.edu" class="contact-link">
-            placeholder@university.edu
-          </a>.
+          <a href="mailto:andrew.putman@ontariotechu.net" class="contact-link">
+            andrew.putman@ontariotechu.net
+          </a>
         </p>
 
         <!-- PLACEHOLDER: Replace each # with your real profile URLs -->
         <ul class="contact-links" aria-label="External profiles">
           <li>
-            <a href="https://orcid.org/PLACEHOLDER"
+            <a href="https://orcid.org/0000-0002-2757-6718"
                class="contact-link"
                target="_blank"
                rel="noopener noreferrer">&#10132; ORCID Profile</a>
           </li>
-          <li>
+          <!-- <li>
             <a href="https://scholar.google.com/citations?user=PLACEHOLDER"
                class="contact-link"
                target="_blank"
                rel="noopener noreferrer">&#10132; Google Scholar</a>
-          </li>
+          </li> -->
           <li>
-            <a href="https://github.com/PLACEHOLDER"
+            <a href="https://github.com/putman-a"
                class="contact-link"
                target="_blank"
                rel="noopener noreferrer">&#10132; GitHub</a>
@@ -294,8 +321,7 @@
       <div class="cv-card">
         <h2 id="cv-heading" class="section-label">Curriculum Vitae</h2>
         <p>Download a PDF copy of my full CV below.</p>
-        <!-- PLACEHOLDER: Replace href with the path to your actual CV -->
-        <a href="assets/cv-placeholder.pdf"
+        <a href="assets/Public_CV.pdf"
            class="btn-download"
            target="_blank"
            rel="noopener noreferrer">
