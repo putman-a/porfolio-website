@@ -24,7 +24,6 @@
   <header class="site-header" role="banner">
 
     <!-- Left: Name card -->
-    <!-- PLACEHOLDER: Replace name and roles with real values -->
     <div class="name-card">
       <span class="name-card__name">Andrew<br>Putman</span>
       <ul class="name-card__roles" aria-label="Roles">
@@ -48,21 +47,21 @@
       <ul class="nav-links" id="nav-links" role="list">
         <!-- Projects link -->
         <li><a href="#projects" class="nav-btn">Projects</a></li>
-        <!-- ORCID link -->
-        <li>
+        <!-- Contact info link-->
+        <li><a href="#contact" class="nav-btn">Contact</a></li>
+        <!-- ORCID Profile link -->
+<!--        <li>
           <a href="https://orcid.org/0000-0002-2757-6718"
              class="nav-btn"
              target="_blank"
-             rel="noopener noreferrer">ORCID</a>
-        </li>
-        <!-- Contact info link-->
-        <li><a href="#contact" class="nav-btn">Contact</a></li>
+             rel="noopener noreferrer">ORCID Profile</a>
+        </li>  -->
         <!-- Public CV PDF -->
         <li>
           <a href="assets/Public_CV.pdf"
              class="nav-btn"
              target="_blank"
-             rel="noopener noreferrer">CV</a>
+             rel="noopener noreferrer">Academic CV</a>
         </li>
       </ul>
     </nav>
@@ -73,23 +72,19 @@
        ══════════════════════════════════════════════════════════ -->
   <main id="main-content">
 
-    <!-- ── Above-the-fold: Bio + Highlighted Projects ─────── -->
-    <section class="above-fold" aria-label="Introduction and highlighted projects">
+    <!-- Bio Header -->
+    <block class="rounded-header" id="bio-heading-block">
+      <h2 class="section-title" id="bio-heading">About Me</h2>
+    </block>
+
+    <!-- ── Bio ─────── -->
+    <section class="bio" aria-label="introduction">
 
       <!-- Bio card -->
-      <aside class="bio-card" aria-labelledby="bio-heading">
-        <!-- Unbcomment to add photo above bio -->
-        <!-- <div class="bio-card__avatar">
-          <div class="bio-card__avatar-placeholder" role="img" aria-label="Portrait placeholder">
-            &#9679;
-          </div>
-        </div> -->
+      <block class="bio-card" aria-labelledby="bio-heading">
 
-        <h2 id="bio-heading" class="section-label">Bio</h2>
-
-        <!-- PLACEHOLDER: Replace with your actual bio -->
         <p class="bio-card__text">
-          Hi! I'm a Researcher and PhD student in the <a href="https://www.healthsystemsresearch.ca/" class="contact-link" target="_blank" rel="noopener noreferrer">Health Systems Research Lab</a> and the <a href="https://www.trustworthyai.ca/" class="contact-link" target="_blank" rel="noopener noreferrer">Trustworthy AI Lab</a> at <a href="https://ontariotechu.ca/" class="contact-link" target="_blank" rel="noopener noreferrer">Ontario Tech University</a>.<br><br>
+          Hi! I'm a researcher and PhD student in the <a href="https://www.healthsystemsresearch.ca/" class="bio-link" target="_blank" rel="noopener noreferrer">Health Systems Research Lab</a> and the <a href="https://www.trustworthyai.ca/" class="bio-link" target="_blank" rel="noopener noreferrer">Trustworthy AI Lab</a> at <a href="https://ontariotechu.ca/" class="bio-link" target="_blank" rel="noopener noreferrer">Ontario Tech University</a>.<br><br>
         </p>
 
         <div class="bio-expandable bio-expandable--hidden" id="bio-more">
@@ -102,81 +97,40 @@
           <p class="bio-card__text">
             My primary research interests centre around bias, fairness, and equity in health and predicitve systems. I care deeply about the HOWs and WHYs that underpin our knowledge.
           </p>
-          </div>
+        </div>
 
-          <button class="bio-toggle" aria-expanded="false" aria-controls="bio-more">Read more ↓</button>
+        <button class="bio-toggle" aria-expanded="false" aria-controls="bio-more">Read more ↓</button>
 
-          <p class="bio-card__text">
-            <br>On this page you can find links to my published work as well as see visualization and data storytelling projects that I have been working on.
+        <p class="bio-card__text">
+          <br>On this page you can find links to my published work as well as see visualization and data storytelling projects that I have been working on.
         </p>
-      </aside>
-
-      <!-- Highlighted projects (3 cards) -->
-      <div class="highlight-strip" aria-label="Highlighted projects">
-
-        <!-- HIGHLIGHT 1 -->
-        <article class="project-card">
-          <div class="project-card__image">
-            <img src="assets/projectcard_image/crop_sgba52.png" alt="SGBA-5 Tool" loading="lazy">
-          </div>
-          <span class="project-card__label">Tool: The SGBA-5</span>
-          <div class="project-card__body">
-            <p>The sex- and gender-based assessment tool-5 item (SGBA-5) is a measurement tool that I co-developed with Prof. Shilpa Dogra to help health researchers better understand how sex and gender influences health, particularly in studies that have small sample sizes.</p>
-          </div>
-          <div></div>
-          <a href="https://doi.org/10.1371/journal.pone.0323834.s001" class="project-card__pill-link">The SGBA-5 Documentation and Instructions for Use<br>(PDF)</a>
-          <a href="https://doi.org/10.1371/journal.pone.0323834" class="project-card__pill-link">Intial Validity and Reliability Testing of the SGBA-5<br>(Journal Article)</a>
-          <a href="https://putman-a.github.io/SGBA-5_example_analysis/" class="project-card__pill-link">Example Analysis: Using the SGBA-5 with Simulated Data<br>(eBook)</a>
-        </article>
-
-        <!-- HIGHLIGHT 2 -->
-        <article class="project-card">
-          <div class="project-card__image">
-            <img src="assets/projectcard_image/crop_person-scrolly.png" alt="Person-centred scrollytelling" loading="lazy">
-          </div>
-          <span class="project-card__label">Data Story: Who Says It's Fair?</span>
-          <div class="project-card__body">
-            <p>
-              This work-in-progress data storytelling article uses the d3 and scrollama javascript libraries in svelte to scaffold an introduction to current AI harms.<br><br>
-              Readers are lead through exploring AI harms at a systemic level using data from the AI Incident Respository before centring the story on how real people are being affected through anonmyized qualitative snapshots.
-            </p>
-          </div>
-          <div></div>
-          <a href="https://bias-personcentred-scrollytell.vercel.app/" class="project-card__pill-link">Who Says It's Fair?<br>(Article)</a>
-          <a href="https://github.com/putman-a/bias-personcentred-scrollytell" class="project-card__pill-link">Code Behind the Article<br>(GitHub Repo)</a>
-        </article>
-
-        <!-- Highlight 3 -->
-        <article class="project-card">
-          <div class="project-card__image">
-            <img src="assets/projectcard_image/crop_storyboard.png" alt="Person-centred scrollytelling" loading="lazy">
-          </div>
-          <span class="project-card__label">Design Process: Bill 2 Storyboard </span>
-          <div class="project-card__body">
-            <p>
-              PLACEHOLDER -- Translate storyboard reflection into blog format.
-            </p>
-          </div>
-          <a href="#project-3" class="project-card__pill-link">PLACEHOLDER</a>
-        </article>
-
-      </div><!-- /.highlight-strip -->
+      </block>
     </section>
 
-    <!-- ── Full Projects Grid ─────────────────────────────── -->
+    <!-- Projects header -->
+    <block class="rounded-header" id="projects-heading-block">
+        <h2 class="section-title" id="projects-heading">Projects</h2>
+    </block>
+
+    <!-- ── Projects Grid ─────────────────────────────── -->
     <section id="projects" class="section-projects" aria-labelledby="projects-heading">
-      <h2 id="projects-heading" class="section-title">All Projects</h2>
+
+      <div class="projects-filters" id="projects-filters" role="group" aria-label="Filter projects by tag"></div>
 
       <div class="projects-grid">
 
         <!-- SGBA-5 -->
-        <article class="project-card" id="project-1">
-          <span class="project-card__label">Tool</span>
+        <article class="project-card" id="project-SGBA5">
+          <div class="project-card__image">
+            <img src="assets/projectcard_image/crop_sgba52.png" alt="SGBA-5 Tool" loading="lazy">
+          </div>
+          <span class="project-card__label">Measurement Tool</span>
           <div class="project-card__body">
             <h3 class="project-card__title">The SGBA-5</h3>
             <p class="project-card__desc">
               The sex- and gender-based assessment tool-5 item (SGBA-5) is a measurement tool that I co-developed with Prof. Shilpa Dogra to help health researchers better understand how sex and gender influences health, particularly in studies that have small sample sizes.
             </p>
+            <h3 class="project-card__subtitle">Tags</h3>
             <ul class="project-card__tags" aria-label="Tags">
               <li class="tag">Sex & Gender</li>
               <li class="tag">Health Science</li>
@@ -185,20 +139,25 @@
             </ul>
           </div>
           <div></div>
-          <a href="https://doi.org/10.1371/journal.pone.0323834.s001" class="project-card__pill-link">The SGBA-5 Documentation and Instructions for Use<br>(PDF)</a>
-          <a href="https://doi.org/10.1371/journal.pone.0323834" class="project-card__pill-link">Intial Validity and Reliability Testing of the SGBA-5<br>(Journal Article)</a>
-          <a href="https://putman-a.github.io/SGBA-5_example_analysis/" class="project-card__pill-link">Example Analysis: Using the SGBA-5 with Simulated Data<br>(eBook)</a>
+          <h3 class="project-card__subtitle">Links</h3>
+          <a href="https://doi.org/10.1371/journal.pone.0323834.s001" class="project-card__pill-link">SGBA-5 & Documentation</a>
+          <a href="https://doi.org/10.1371/journal.pone.0323834" class="project-card__pill-link">Journal Article</a>
+          <a href="https://putman-a.github.io/SGBA-5_example_analysis/" class="project-card__pill-link">Example Analysis (eBook)</a>
         </article>
 
         <!-- Scrollytelling Bias -->
-        <article class="project-card" id="project-2">
+        <article class="project-card" id="project-scrollybias">
+          <div class="project-card__image">
+            <img src="assets/projectcard_image/crop_person-scrolly.png" alt="Person-centred scrollytelling" loading="lazy">
+          </div>
           <span class="project-card__label">Data Story</span>
           <div class="project-card__body">
             <h3 class="project-card__title">Who Says It's Fair?</h3>
             <p class="project-card__desc">
-              This work-in-progress data storytelling article uses the d3 and scrollama javascript libraries in svelte to scaffold an introduction to current AI harms.<br><br>
-              Readers are lead through exploring AI harms at a systemic level using data from the AI Incident Respository before centring the story on how real people are being affected through anonmyized qualitative snapshots.
+              <span style="color: #f7f5ff;">Project Status:</span> This work-in-progress data storytelling article uses the d3 and scrollama javascript libraries in svelte to scaffold an introduction to current AI harms.<br><br>
+              <span style="color: #f7f5ff;">Article Description:</span> Readers are lead through exploring AI harms at a systemic level using data from the AI Incident Respository before centring the story on how real people are being affected through anonmyized qualitative snapshots.
             </p>
+            <h3 class="project-card__subtitle">Tags</h3>
             <ul class="project-card__tags" aria-label="Tags">
               <li class="tag">Fairness</li>
               <li class="tag">Scrollytelling</li>
@@ -206,44 +165,32 @@
             </ul>
           </div>
           <div></div>
-          <a href="https://bias-personcentred-scrollytell.vercel.app/" class="project-card__pill-link">Who Says It's Fair?<br>(Article)</a>
-          <a href="https://github.com/putman-a/bias-personcentred-scrollytell" class="project-card__pill-link">Code Behind the Article<br>(GitHub Repo)</a>
+          <h3 class="project-card__subtitle">Links</h3>
+          <a href="https://bias-personcentred-scrollytell.vercel.app/" class="project-card__pill-link">Scrollytelling Article</a>
+          <a href="https://github.com/putman-a/bias-personcentred-scrollytell" class="project-card__pill-link">GitHub Repo for the Article</a>
         </article>
 
-        <!-- PLACEHOLDER: Replace with real project 3 -->
+        <!-- PLACEHOLDER -->
         <article class="project-card" id="project-3">
-          <span class="project-card__label">Design Process</span>
+          <div class="project-card__image">
+            <img src="assets/projectcard_image/crop_storyboard.png" alt="Person-centred scrollytelling" loading="lazy">
+          </div>
+          <span class="project-card__label">Type</span>
           <div class="project-card__body">
-            <h3 class="project-card__title">Bill 2 Storyboard</h3>
+            <h3 class="project-card__title">Title</h3>
             <p class="project-card__desc">
-              PLACEHOLDER -- Translate storyboard reflection into blog format.
+              PLACEHOLDER -- Description
             </p>
             <ul class="project-card__tags" aria-label="Tags">
-              <li class="tag">Process</li>
-              <li class="tag">2026</li>
+              <li class="tag">Tag</li>
+              <li class="tag">Tag</li>
             </ul>
           </div>
           <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">PLACEHOLDER</a>
         </article>
 
-        <!-- PLACEHOLDER: Replace with real project 4 -->
-        <article class="project-card" id="project-4">
-          <span class="project-card__label">Project 4</span>
-          <div class="project-card__body">
-            <h3 class="project-card__title">Project Title Placeholder</h3>
-            <p class="project-card__desc">
-              PLACEHOLDER -- TBD
-            </p>
-            <ul class="project-card__tags" aria-label="Tags">
-              <li class="tag">Tag A</li>
-              <li class="tag">Tag B</li>
-            </ul>
-          </div>
-          <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">PLACEHOLDER</a>
-        </article>
-
-        <!-- PLACEHOLDER: Replace with real project 5 -->
-        <!-- <article class="project-card" id="project-5">
+        <!-- Project Template -->
+        <!-- <article class="project-card" id="project-name">
           <span class="project-card__label">Project 5</span>
           <div class="project-card__body">
             <h3 class="project-card__title">Project Title Placeholder</h3>
@@ -253,74 +200,81 @@
             </p>
             <ul class="project-card__tags" aria-label="Tags">
               <li class="tag">Tag A</li>
-              <li class="tag">Tag B</li> -->
+              <li class="tag">Tag B</li> 
             </ul>
-          </div>
-          <!-- <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a> -->
-        </article>
-
-        <!-- PLACEHOLDER: Replace with real project 6 -->
-        <!-- <article class="project-card" id="project-6">
-          <span class="project-card__label">Project 6</span>
-          <div class="project-card__body">
-            <h3 class="project-card__title">Project Title Placeholder</h3>
-            <p class="project-card__desc">
-              Describe the project here — what it explores, how it was conducted,
-              and what the key findings or outputs were. Two to three sentences.
-            </p>
-            <ul class="project-card__tags" aria-label="Tags">
-              <li class="tag">Tag A</li>
-              <li class="tag">Tag B</li>
-            </ul>
-          </div>
+          </div> 
           <a href="#" class="project-card__pill-link" target="_blank" rel="noopener noreferrer">View Project</a>
         </article> -->
 
-      </div><!-- /.projects-grid -->
+      </div>
     </section>
+
+    <!-- Contact header -->
+    <block class="rounded-header" id="contact-heading-block">
+        <h2 class="section-title" id="contact-heading">Contact</h2>
+    </block>
 
     <!-- ── Contact ────────────────────────────────────────── -->
     <section id="contact" class="section-contact" aria-labelledby="contact-heading">
       <div class="contact-card">
         <h2 id="contact-heading" class="section-label">Contact</h2>
 
-        <!-- PLACEHOLDER: Replace with your real email address -->
-        <p>
-          The best way to reach me is by email at
-          <a href="mailto:andrew.putman@ontariotechu.net" class="contact-link">
-            andrew.putman@ontariotechu.net
-          </a>
-        </p>
+        <!-- email -->
+        <p>The best way to reach me is by email at</p>
+        <p style="font-family:'Courier New', Courier, monospace; font-size: 1.25rem;"><span>andrew.putman [at] ontariotechu.net</span></p>
+        <br><br>
 
-        <!-- PLACEHOLDER: Replace each # with your real profile URLs -->
+        <h3>Profile Links</h3><br>
+        <!-- profile URLs -->
         <ul class="contact-links" aria-label="External profiles">
           <li>
             <a href="https://orcid.org/0000-0002-2757-6718"
                class="contact-link"
                target="_blank"
-               rel="noopener noreferrer">&#10132; ORCID Profile</a>
+               rel="noopener noreferrer"
+               aria-label="ORCID profile"
+               title="ORCID Profile">
+               <svg viewBox="0 0 256 256" width="24" height="24" aria-hidden="true" focusable="false">
+                <circle cx="128" cy="128" r="128" fill="#A6CE39"/>
+                <path fill="#FFFFFF" d="M86.3 186.2H70.9V79.1h15.4v107.1z"/>
+                <path fill="#FFFFFF" d="M108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4z"/>
+                <path fill="#FFFFFF" d="M88.7 56.8a10.1 10.1 0 1 1-20.2 0 10.1 10.1 0 0 1 20.2 0z"/>
+              </svg>
+              <span class="visually-hidden">ORCID Profile</span>
+            </a>
           </li>
           <!-- <li>
             <a href="https://scholar.google.com/citations?user=PLACEHOLDER"
                class="contact-link"
                target="_blank"
-               rel="noopener noreferrer">&#10132; Google Scholar</a>
+               rel="noopener noreferrer"
+               aria-label="Google Scholar"
+               title="Google Scholar">
+              <span class="visually-hidden">Google Scholar</span>
+            </a>
           </li> -->
           <li>
             <a href="https://github.com/putman-a"
                class="contact-link"
                target="_blank"
-               rel="noopener noreferrer">&#10132; GitHub</a>
+               rel="noopener noreferrer"
+               aria-label="GitHub Profile"
+               title="GitHub Profile">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18.91-.25 1.89-.38 2.86-.38.97 0 1.95.13 2.86.38 2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.73.8 1.18 1.82 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.56C20.71 21.39 24 17.08 24 12c0-6.27-5.23-11.5-12-11.5z"/>
+              </svg>
+              <span class="visually-hidden">GitHub Profile</span>
+            </a>
           </li>
         </ul>
       </div>
     </section>
 
     <!-- ── CV ─────────────────────────────────────────────── -->
-    <section id="cv" class="section-cv" aria-labelledby="cv-heading">
+<!--    <section id="cv" class="section-cv" aria-labelledby="cv-heading">
       <div class="cv-card">
         <h2 id="cv-heading" class="section-label">Curriculum Vitae</h2>
-        <p>Download a PDF copy of my full CV below.</p>
+        <p>A copy of my CV can be found below.</p>
         <a href="assets/Public_CV.pdf"
            class="btn-download"
            target="_blank"
@@ -328,7 +282,7 @@
           &#8659; Download CV (PDF)
         </a>
       </div>
-    </section>
+    </section> -->
 
   </main>
 
